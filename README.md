@@ -2,7 +2,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-vl--jepa--jetson-blue?logo=github)](https://github.com/mandarwagh9/vl-jepa-jetson)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Jetson](https://img.shields.io/badge/NVIDIA-Jetson%20Orin%20Nano-76B900?logo=nvidia)](https://developer.nvidia.com/embedded/jetson-orin-nano)
+[![Jetson](https://img.shields.io/badge/NVIDIA-Jetson%20Orin%20Nano-76B900?logo=nvidia)](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/)
 
 Implementation of VL-JEPA optimized for **NVIDIA Jetson Orin Nano (8GB)** with memory-efficient training using FP16, gradient checkpointing, and 8-bit optimizers.
 
@@ -351,7 +351,7 @@ MIT License - see LICENSE file for details
 
 - Based on [I-JEPA](https://arxiv.org/abs/2301.08243) by Meta AI
 - Inspired by [V-JEPA](https://arxiv.org/abs/2401.08377)
-- Built for [NVIDIA Jetson](https://developer.nvidia.com/embedded/jetson-orin-nano)
+- Built for [NVIDIA Jetson](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/)
 
 ## 📧 Contact
 
